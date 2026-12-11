@@ -1,0 +1,6 @@
+# For running the tests and scripts/run_local.py on a laptop (no Docker, no Airflow).
+pandas>=2.1
+numpy>=1.26
+requests>=2.31
+SQLAlchemy>=1.4.36
+pytest>=8
